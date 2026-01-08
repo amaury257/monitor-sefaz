@@ -1,0 +1,20 @@
+IMPORTANTE: LEIA ANTES DE TENTAR PUBLICAR
+
+⚠️ ESTA APLICAÇÃO NÃO FUNCIONA EM HOSPEDAGEM COMPARTILHADA COMUM (CPANEL/HOSTINGER SITE) ⚠️
+
+O motivo:
+Aplicações Streamlit (Python) precisam de um servidor dedicado rodando continuamente. Hospedagens de site comuns (PHP/HTML) não permitem isso.
+
+OPÇÕES PARA PUBLICAR:
+
+1. STREAMLIT CLOUD (Grátis - Recomendado)
+   - Acesse: share.streamlit.io
+   - Requer: Conta no GitHub
+   - Vantagem: Fica online 24h sem seu PC estar ligado.
+
+2. NGROK (Grátis - Roda no seu PC)
+   - Baixe: ngrok.com
+   - Vantagem: Cria um link público para o site que já está rodando no seu PC.
+   - Desvantagem: O site sai do ar se você desligar o PC ou fechar o terminal.
+
+ NÃO ADIANTA FAZER UPLOAD DESTA PASTA PARA O GERENCIADOR DE ARQUIVOS DA HOSTINGER (Pasta public_html). O SITE NÃO VAI ABRIR.

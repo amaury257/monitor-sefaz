@@ -1,0 +1,26 @@
+Como sua pasta ainda não está conectada, vou criar os scripts para automatizar tudo.
+
+Passo 1: O Script de Configuração (Rodar 1 vez)
+Este script vai conectar sua pasta SEFAZ ao repositório que você criou no GitHub.
+
+Edited
+configurar_git.bat
++12
+-0
+Passo 2: O Botão Mágico de Atualização (Usar Sempre)
+Este é o arquivo que você vai usar no dia a dia. Fez uma mudança no código? Clica nele!
+
+Edited
+ATUALIZAR_SITE.bat
++9
+-0
+Como usar:
+PRIMEIRA VEZ:
+Vá na pasta c:\dell\Python\SEFAZ.
+Dê duplo clique em configurar_git.bat.
+Nota: Se aparecer uma janela pedindo para fazer login no GitHub, faça o login.
+SEMPRE QUE QUISER ATUALIZAR:
+Faça suas alterações no código.
+Dê duplo clique em ATUALIZAR_SITE.bat.
+Pronto! O Streamlit Cloud detecta a mudança e atualiza o site sozinho. 🎉
+
